@@ -126,11 +126,4 @@ class headquarters(card):
         super().__init__(id, name, card_type, tags, rule_text)
         self.hit_points = hit_points
   
-
-####testing
-
-Spacepiratehideaway = headquarters("200", "Space Pirate Hideaway", 
-                                   "Headquarters", "#pirate", "THE ONE PIECE IS REAL!!!!!!", 40)
-
-###Spacepiratehideaway.printinfo()
         
