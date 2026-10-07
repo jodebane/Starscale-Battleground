@@ -24,9 +24,5 @@ def cardsearch(cardname):
 
 
 
-###test of function
-
-###print(cardsearch("starscale alpha"))
-
 
 
