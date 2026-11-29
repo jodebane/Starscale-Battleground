@@ -1,7 +1,7 @@
 DROP database SSBG_cards;
 CREATE database SSBG_cards;
 
-CREATE TABLE SSBG_cards.cardslist(
+CREATE TABLE SSBG_cards.base_cards_list(
 card_id int PRIMARY KEY NOT NULL,
 card_name varchar(255) NOT NULL,
 card_type varchar(255) NOT NULL,
