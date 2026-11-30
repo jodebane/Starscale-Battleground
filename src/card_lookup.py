@@ -1,17 +1,8 @@
-import mysql.connector
+import database
+from database import connection
 
-# Establish connection to the database
-connection = mysql.connector.connect(
-        host="*",        
-        user="*",    # Replace with your MySQL username
-        password="*",# Replace with your MySQL password
-        database="*" # Replace with your target database name
-    )
 
-###prints message if connection is successful
-if connection.is_connected():
-        print("Successfully connected to MySQL database!")
-
+>>>>>>> origin
 ###searches for a card
 def cardsearch(cardname):
     cursor = connection.cursor()
@@ -20,7 +11,6 @@ def cardsearch(cardname):
     if row is None:
         return None  # or [] or raise, however you want to handle it
     return [value for value in row if value is not None]
-
 
 
 
