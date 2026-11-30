@@ -3,7 +3,7 @@ import mysql.connector
 # Establish connection to the database
 
 connection = mysql.connector.connect(
-        host="****",        
+        host="**a*",        
         user="****",    # Replace with your MySQL username
         password="****",# Replace with your MySQL password
         database="****" # Replace with your target database name
