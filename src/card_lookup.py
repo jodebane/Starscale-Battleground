@@ -1,9 +1,6 @@
 import database
 from database import connection
 
-
->>>>>>> origin
-###searches for a card
 def cardsearch(cardname):
     cursor = connection.cursor()
     cursor.execute("SELECT * FROM base_cards_list WHERE Name = %s", (cardname,))
